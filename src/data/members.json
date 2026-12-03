@@ -183,5 +183,10 @@
         "title": "Ruben Leuzinger",
         "url": "https://rubenleuzinger.com",
         "feed": null
+    },
+    {
+         "title": "Isabel (proxophy)",
+        "url": "https://proxophy.github.io/",
+        "feed": "https://proxophy.github.io/index.xml"
     }
 ]

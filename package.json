@@ -18,7 +18,7 @@
     "clean-css": ">=5.3.3",
     "cssesc": "^3.0.0",
     "eleventy-plugin-svg-contents": "^0.7.0",
-    "html-minifier": "^5.5.2",
+    "html-minifier": "^5.5.3",
     "sass": "^1.109.0",
     "terser": "^5.51.4"
   }

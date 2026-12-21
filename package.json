@@ -19,7 +19,7 @@
     "cssesc": "^3.0.0",
     "eleventy-plugin-svg-contents": "^0.7.0",
     "html-minifier": "^5.5.3",
-    "sass": "^1.109.0",
+    "sass": "^2.1.0",
     "terser": "^5.51.4"
   }
 }

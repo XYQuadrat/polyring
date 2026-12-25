@@ -102,7 +102,7 @@
     {
         "title": "Emil Elakehal",
         "url": "https://emil.elakehal.com/",
-        "feed": null
+        "feed": "https://emil.elakehal.com/rss.xml"
     },
     {
         "title": "Tobias Steinbrecher",

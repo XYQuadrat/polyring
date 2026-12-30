@@ -188,5 +188,10 @@
          "title": "Isabel (proxophy)",
         "url": "https://proxophy.github.io/",
         "feed": "https://proxophy.github.io/index.xml"
+    },
+    {
+    "title": "Batuhan Akar",
+    "url": "https://batuhanakar.com/",
+    "feed": null
     }
 ]
